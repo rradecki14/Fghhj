@@ -1,0 +1,6 @@
+{
+  "name": "SmokeWatch AI",
+  "description": "AI-powered detection system for tracking smoking, vaping, and exhaled smoke with temporal smoothing. Features multi-state reviews and automated feed scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
